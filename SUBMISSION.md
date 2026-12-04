@@ -1,8 +1,8 @@
 # Problem 1 — High-Precision Bond Pricing Engine
 
-**Candidate Name:** [Full name]  
-**Institution & Roll Identifier:** [College | Roll number]  
-**GitHub Repository Link:** [URL]  
+**Candidate Name:** [HARIHARAN B]  
+**Institution & Roll Identifier:** [Anna University, College of Engineering Guindy| 2023103704]  
+**GitHub Repository Link:** [https://github.com/Hariharan0607/QuantBond]  
 **Target Commit Hash:** [SHA]
 
 ## 1. Problem Definition
