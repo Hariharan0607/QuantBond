@@ -1,0 +1,4 @@
+bond_id,face_value,coupon_rate,maturity_date,settlement_date,frequency,day_count,yield_rate,base_price,base_demand,elasticity
+YUBI001,1000,0.08,2030-12-31,2026-12-04,2,ACT/ACT-ISDA,0.075,101.25,10000,-1.4
+YUBI002,100000,0.065,2029-06-30,2026-12-04,2,ACT/365F,0.07,98.50,5000,-0.9
+YUBI003,1000,0.05,2028-12-15,2026-12-04,4,ACT/360,0.052,99.00,2500,-1.1
